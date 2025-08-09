@@ -53,17 +53,9 @@ python app.py
 
 Open the URL provided in the console in your web browser to interact with the sentiment analysis model.
 
-## Project Structure
-(You can add a more detailed breakdown of your project files here, e.g.,)
+## What you can do?
+### option 1
+For a detailed walkthrough of the entire process, including data preprocessing and model training, please see the Movie_Sentiment_Analyzer.ipynb Jupyter Notebook.
 
-app.py: Contains the Gradio application code for user interaction.
-
-model.py: (Optional) Contains the code for building, training, and saving the sentiment analysis model.
-
-trained_model/: (Optional) Directory to store the trained model files.
-
-data/: (Optional) Directory to store the movie review dataset.
-
-requirements.txt: Lists the Python dependencies.
-
-README.md: The current file, providing an overview of the project.
+### option 2
+To skip the training process, you can use the pre-trained model.h5 and tokenizer.pkl files. Open the Model Train And Web Application.ipynb notebook, which is set up to load these files and immediately run the web application.
